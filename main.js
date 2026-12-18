@@ -3,7 +3,7 @@
 (function () {
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) return;
-  var sel = '.section-head, .pillar, .card, .event, .help-card, .stat, .story, .collage, .split > div, .split > img, .split > form, .give-card, .tax-note, .resource, .tier, .coming-soon, .timeline li, .pillar-head, .trust li';
+  var sel = '.train-divider, .section-head, .pillar, .card, .event, .help-card, .stat, .story, .collage, .split > div, .split > img, .split > form, .give-card, .tax-note, .resource, .tier, .coming-soon, .timeline li, .pillar-head, .trust li';
   var items = Array.prototype.slice.call(document.querySelectorAll(sel));
   if (!items.length) return;
   document.documentElement.classList.add('js');

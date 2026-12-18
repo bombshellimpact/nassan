@@ -589,3 +589,19 @@ body > .rainbow { border-top: 0; }
 .page-hero .hand-deco.puzzle.h4 { color: var(--orange); }
 .divider .divider-piece { width: 40px; height: 40px; background: none; flex: 0 0 40px; color: var(--blue); transform: rotate(-12deg); }
 .divider .divider-piece .piece { width: 100%; height: 100%; display: block; }
+
+/* Train divider: a little train on a track along the edge between two sections */
+.train-divider { position: relative; height: clamp(84px, 11vw, 132px); overflow: hidden; }
+.train-divider.on-sky { background: var(--tint-blue); }
+.train-divider.on-mint { background: #E6F1D8; }
+.train-divider.on-cream { background: var(--cream); }
+.train-divider .track { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: repeating-linear-gradient(90deg, #B9B2A6 0 12px, transparent 12px 36px); }
+.train-divider .track::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--charcoal); border-radius: 2px; }
+.train-divider .train { position: absolute; bottom: 9px; left: 50%; width: clamp(280px, 44vw, 520px); transform: translateX(-50%); }
+.train-svg { display: block; width: 100%; height: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  .js .train-divider.reveal { opacity: 1; transform: none; }
+  .js .train-divider.reveal .train { transform: translateX(calc(-50vw - 100%)); transition: transform 2.8s cubic-bezier(.16, .8, .24, 1); }
+  .js .train-divider.reveal.in .train { transform: translateX(-50%); }
+  .js .train-divider.reveal.in:hover .train, .train-divider:hover .train { transform: translateX(-20%); transition-duration: 1.2s; }
+}
