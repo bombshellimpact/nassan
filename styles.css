@@ -568,3 +568,7 @@ body > .rainbow { border-top: 0; }
 .story figcaption { color: var(--gray); }
 .story blockquote::before { color: var(--orange); }
 .stat { box-shadow: 0 6px 0 rgba(45, 38, 32, .06); }
+
+/* Site-wide rule: soft colour washes for backgrounds, strong brand colours only as accents */
+.bg-mint { background: #E6F1D8; }
+.tint { background: #FDF3CF; }
