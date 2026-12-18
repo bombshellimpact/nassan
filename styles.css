@@ -545,3 +545,9 @@ body > .rainbow { border-top: 0; }
 
 /* Our story section: plain white so the yellow section above has room */
 .bg-blue { background: #fff; }
+
+/* Our story: one large photo */
+.collage.single { display: block; }
+.collage.single .photo-img.tall { aspect-ratio: 1 / 1; height: auto; object-position: center; border-radius: var(--radius) var(--radius) 110px var(--radius); box-shadow: 0 24px 50px rgba(45, 38, 32, .16); }
+.collage.single .deco-loop { right: -26px; top: -34px; width: 110px; }
+.collage.single .photo-img.tall:hover { transform: rotate(-1.5deg) scale(1.02); }
