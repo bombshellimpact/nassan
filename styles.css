@@ -638,3 +638,9 @@ body > .rainbow { border-top: 0; }
 .bg-yellow, .tint { --inf: #E3AE00; }
 .bg-sky { --inf: var(--blue); }
 .bg-mint, .dark { --inf: var(--green); }
+
+/* Infinity symbols rock gently left and right instead of pulsing */
+@media (prefers-reduced-motion: no-preference) {
+  .section *:has(> .eyebrow:first-child)::before, .section .split *:has(> .eyebrow:first-child)::before { animation: infinity-tilt 3.6s ease-in-out infinite; transform-origin: center; }
+  @keyframes infinity-tilt { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
+}
