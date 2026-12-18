@@ -555,3 +555,7 @@ body > .rainbow { border-top: 0; }
 /* Featured programs on the light blue wash */
 .bg-sky { background: var(--tint-blue); }
 .bg-sky + .divider { display: none; }
+
+/* Upcoming events on white; give the event rows an outline so they still read as cards */
+.bg-green { background: #fff; }
+.bg-green .event { border: 2px solid var(--line); box-shadow: none; }
