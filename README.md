@@ -1,6 +1,6 @@
 # Nassan's Place website
 
-Static HTML/CSS, eight pages, one stylesheet. No build step, no JavaScript.
+Static HTML/CSS, nine pages, one stylesheet. No build step, no JavaScript.
 
 ## Deploy to Vercel
 1. Push this folder to a GitHub repo with index.html at the root.
@@ -13,5 +13,5 @@ Static HTML/CSS, eight pages, one stylesheet. No build step, no JavaScript.
 - Impact stats on the homepage read TBD. Use confirmed figures only.
 - Testimonial, Nadine's story, sponsor tier benefits and resource guides are placeholders.
 - Forms (newsletter, volunteer, contact) have `action="#"`. Point them at GoHighLevel.
-- Donate buttons link to the current nassansplace.org/donate page. Replace with the processor embed when chosen.
+- Donate buttons go to donate.html, which links to the organisation's PayPal donate button (taken from nassansplace.org/donate). Confirm the PayPal link with the client.
 - Event dates marked TBA, the program list, and the EIN in the footer need confirming with the client.
