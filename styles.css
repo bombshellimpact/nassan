@@ -451,3 +451,4 @@ body > .rainbow { border-top: 0; }
 /* Real photos */
 .photo-img { display: block; width: 100%; height: auto; object-fit: cover; border-radius: var(--radius); }
 .collage .photo-img.tall { aspect-ratio: 3 / 4; height: 100%; object-position: 55% 30%; }
+.collage .photo-img.wide { aspect-ratio: 1 / 1; }
