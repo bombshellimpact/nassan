@@ -1,6 +1,6 @@
 # Nassan's Place website
 
-Static HTML/CSS, nine pages, one stylesheet. No build step, no JavaScript.
+Static HTML/CSS, nine pages, one stylesheet. No build step. One small script (main.js) adds scroll-in effects; the site works without it.
 
 ## Deploy to Vercel
 1. Push this folder to a GitHub repo with index.html at the root.
