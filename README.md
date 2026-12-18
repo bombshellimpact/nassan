@@ -1,6 +1,6 @@
 # Nassan's Place website
 
-Static HTML/CSS, seven pages, one stylesheet. No build step, no JavaScript.
+Static HTML/CSS, eight pages, one stylesheet. No build step, no JavaScript.
 
 ## Deploy to Vercel
 1. Push this folder to a GitHub repo with index.html at the root.
