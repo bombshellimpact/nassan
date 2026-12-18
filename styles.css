@@ -447,3 +447,7 @@ body > .rainbow { border-top: 0; }
 .newsletter-band h2 { color: var(--charcoal); }
 .newsletter-band .btn-sun, .cta-band .btn-sun { background: var(--blue-deep); color: #fff; }
 .newsletter-band .btn-sun:hover, .cta-band .btn-sun:hover { background: #095A7A; }
+
+/* Real photos */
+.photo-img { display: block; width: 100%; height: auto; object-fit: cover; border-radius: var(--radius); }
+.collage .photo-img.tall { aspect-ratio: 3 / 4; height: 100%; object-position: 55% 30%; }
