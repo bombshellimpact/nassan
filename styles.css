@@ -338,3 +338,80 @@ p { margin: 0 0 1.1em; }
 .video-fallback { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 12px; text-align: center; color: #fff; font-weight: 600; font-size: .95rem; text-decoration: none; background: var(--blue-deep); }
 .video-fallback .play { width: 64px; height: 64px; border-radius: 50%; background: var(--yellow); position: relative; }
 .video-fallback .play::after { content: ""; position: absolute; left: 26px; top: 20px; border-left: 20px solid var(--charcoal); border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
+
+/* ===== Colourful layer: brand brights from the design system, calm and static (no flashing or motion) ===== */
+.rainbow { height: 10px; background: linear-gradient(90deg, var(--blue) 0 16.6%, var(--yellow) 0 33.3%, var(--green) 0 50%, var(--orange) 0 66.6%, var(--violet) 0 83.3%, var(--red) 0); }
+.site-footer { padding-top: 0; }
+.site-footer .footer-grid { padding-top: 72px; }
+
+/* Section colour washes */
+.bg-yellow { background: #FDF3CF; }
+.bg-blue { background: var(--tint-blue); }
+.bg-green { background: #E6F1D8; }
+.hero { background: radial-gradient(circle at 8% 18%, #FDF3CF 0 150px, transparent 151px), radial-gradient(circle at 96% 92%, #F7DDC6 0 170px, transparent 171px), radial-gradient(circle at 52% 104%, #E7D8EE 0 120px, transparent 121px), var(--cream); overflow: hidden; }
+.hero-art::before { background: linear-gradient(135deg, #BFE0EC, #CFE6EF 45%, #DCEBCB); }
+
+/* Scattered handprints */
+.hand-deco { z-index: 0; opacity: .9; }
+.hand-deco .hand { width: 100%; height: 100%; }
+.hand-deco.h1 { color: var(--yellow); width: 58px; height: 58px; top: 12%; left: 44%; transform: rotate(-18deg); }
+.hand-deco.h2 { color: var(--green); width: 46px; height: 46px; bottom: 9%; right: 3%; transform: rotate(16deg); }
+.hand-deco.h3 { color: var(--orange); width: 40px; height: 40px; top: 7%; left: 3%; transform: rotate(12deg); }
+.hand-deco.h4 { color: var(--violet); width: 44px; height: 44px; bottom: 12%; left: 40%; transform: rotate(-10deg); }
+.hand-deco.h5 { color: var(--red); width: 34px; height: 34px; top: 10%; right: 12%; transform: rotate(24deg); }
+.hero .wrap, .page-hero .wrap { position: relative; z-index: 1; }
+.page-hero { overflow: hidden; background: linear-gradient(120deg, var(--tint-blue), #E6F1D8 55%, #FDF3CF); }
+.page-hero .hand-deco.h2 { bottom: 14%; right: 14%; }
+.page-hero .hand-deco.h4 { top: 16%; left: auto; right: 30%; bottom: auto; }
+
+/* Headings and labels */
+.section-head h2::after, .pillar-head h2::after { content: ""; display: block; width: 132px; height: 8px; margin: 18px auto 0; border-radius: 8px; background: linear-gradient(90deg, var(--blue) 0 25%, var(--yellow) 0 50%, var(--green) 0 75%, var(--orange) 0); }
+.pillar-head h2::after { margin-left: 0; background: var(--c); }
+.eyebrow { display: inline-block; background: var(--paper); border: 2px solid var(--blue); border-radius: 999px; padding: 5px 14px; }
+.dark .eyebrow { background: transparent; border-color: var(--yellow); }
+.hero h1 .underline { color: var(--charcoal); background: var(--yellow); border-radius: 14px; padding: 0 .16em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+/* Hero pills and nav */
+.pills a:nth-child(1) { background: var(--tint-green); border-color: var(--green); }
+.pills a:nth-child(2) { background: var(--tint-orange); border-color: var(--orange); }
+.main-nav a:not(.btn):nth-child(1):hover, .main-nav a:nth-child(1)[aria-current] { border-color: var(--blue); }
+.main-nav a:not(.btn):nth-child(2):hover, .main-nav a:nth-child(2)[aria-current] { border-color: var(--orange); }
+.main-nav a:not(.btn):nth-child(3):hover, .main-nav a:nth-child(3)[aria-current] { border-color: var(--green); }
+.main-nav a:not(.btn):nth-child(4):hover, .main-nav a:nth-child(4)[aria-current] { border-color: var(--violet); }
+.main-nav a:not(.btn):nth-child(5):hover, .main-nav a:nth-child(5)[aria-current] { border-color: var(--red); }
+.main-nav a:not(.btn):nth-child(6):hover, .main-nav a:nth-child(6)[aria-current] { border-color: var(--yellow); }
+.main-nav a:not(.btn):nth-child(7):hover, .main-nav a:nth-child(7)[aria-current] { border-color: var(--blue); }
+.nav-donate, .hero .btn-primary { background: var(--orange); color: var(--charcoal); }
+.nav-donate:hover, .hero .btn-primary:hover { background: #F28C48; }
+
+/* Cards filled with colour */
+.pillar { background: var(--t); border-color: transparent; border-top: 8px solid var(--c); }
+.pillar .icon { background: var(--c); border-radius: 50%; }
+.pillar p { color: var(--charcoal); }
+.card { border-bottom-width: 8px; }
+.card .tag { display: inline-block; align-self: flex-start; background: var(--tint-yellow); border-radius: 999px; padding: 4px 12px; color: var(--charcoal); }
+.c-blue .tag { background: var(--tint-blue); } .c-green .tag { background: var(--tint-green); } .c-orange .tag { background: var(--tint-orange); }
+.event { border: 0; box-shadow: 0 6px 0 rgba(45, 38, 32, .06); }
+.date.t-blue { background: var(--blue-deep); color: #fff; }
+.date.t-green { background: var(--green); color: var(--charcoal); }
+.date.t-orange { background: var(--orange); color: var(--charcoal); }
+.date.t-yellow { background: var(--yellow); color: var(--charcoal); }
+.help-card { border-bottom: 8px solid var(--blue); }
+.help-card.t-yellow { border-color: var(--yellow); } .help-card.t-green { border-color: var(--green); }
+.resource { border-bottom: 8px solid rgba(45, 38, 32, .12); }
+
+/* Impact band in violet */
+.dark { background: #5E3A73; }
+.stat { background: #fff; border: 0; border-top: 8px solid var(--c); }
+.stat strong { color: var(--charcoal); }
+.stat span { color: var(--gray); }
+.story figcaption { color: #E7D8EE; }
+.timeline { border-color: var(--yellow); }
+.timeline li:nth-child(5n+1)::before { background: var(--blue); }
+.timeline li:nth-child(5n+2)::before { background: var(--orange); }
+.timeline li:nth-child(5n+3)::before { background: var(--green); }
+.timeline li:nth-child(5n+4)::before { background: var(--violet); }
+.timeline li:nth-child(5n+5)::before { background: var(--red); }
+.chips li:nth-child(4n+1) { border-color: var(--blue); } .chips li:nth-child(4n+2) { border-color: var(--yellow); }
+.chips li:nth-child(4n+3) { border-color: var(--green); } .chips li:nth-child(4n+4) { border-color: var(--orange); }
+@media (max-width: 900px) { .hand-deco.h1, .hand-deco.h4 { display: none; } }
