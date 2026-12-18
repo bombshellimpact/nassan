@@ -559,3 +559,12 @@ body > .rainbow { border-top: 0; }
 /* Upcoming events on white; give the event rows an outline so they still read as cards */
 .bg-green { background: #fff; }
 .bg-green .event { border: 2px solid var(--line); box-shadow: none; }
+
+/* Our impact on the pale green wash, with dark text */
+.dark { background: #E6F1D8; color: var(--charcoal); }
+.dark h2, .dark h3, .story blockquote { color: var(--charcoal); }
+.dark .eyebrow { color: var(--blue-deep); background: var(--paper); border-color: var(--blue); }
+.dark .section-head p:not(.eyebrow) { color: var(--gray); }
+.story figcaption { color: var(--gray); }
+.story blockquote::before { color: var(--orange); }
+.stat { box-shadow: 0 6px 0 rgba(45, 38, 32, .06); }
