@@ -415,3 +415,4 @@ p { margin: 0 0 1.1em; }
 .chips li:nth-child(4n+1) { border-color: var(--blue); } .chips li:nth-child(4n+2) { border-color: var(--yellow); }
 .chips li:nth-child(4n+3) { border-color: var(--green); } .chips li:nth-child(4n+4) { border-color: var(--orange); }
 @media (max-width: 900px) { .hand-deco.h1, .hand-deco.h4 { display: none; } }
+@media (max-width: 640px) { .hero .hand-deco.h3, .hero .hand-deco.h5 { display: none; } }
