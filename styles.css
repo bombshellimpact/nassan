@@ -441,3 +441,9 @@ body > .rainbow { border-top: 0; }
 .newsletter-band h2 { color: #fff; }
 .newsletter-band .btn-sun, .cta-band .btn-sun { background: var(--yellow); color: var(--charcoal); }
 .newsletter-band .btn-sun:hover, .cta-band .btn-sun:hover { background: #F7CD3A; }
+
+/* Newsletter and CTA bands in grass green, dark text, blue buttons */
+.newsletter-band, .cta-band { background: var(--green); color: var(--charcoal); }
+.newsletter-band h2 { color: var(--charcoal); }
+.newsletter-band .btn-sun, .cta-band .btn-sun { background: var(--blue-deep); color: #fff; }
+.newsletter-band .btn-sun:hover, .cta-band .btn-sun:hover { background: #095A7A; }
