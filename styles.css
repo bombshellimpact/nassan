@@ -487,3 +487,8 @@ body > .rainbow { border-top: 0; }
 .newsletter input { border: 2px solid var(--yellow); }
 .newsletter-band .btn-sun, .cta-band .btn-sun { background: var(--blue-deep); color: #fff; }
 .cta-band .btn-light { border-color: var(--charcoal); }
+
+/* Honored & featured by: spread the logos out across the bar */
+.trust ul { flex: 1 1 520px; justify-content: space-around; gap: 28px 72px; }
+.trust { padding: 36px 0; }
+@media (max-width: 640px) { .trust ul { justify-content: flex-start; gap: 28px; flex-direction: column; align-items: flex-start; } }
