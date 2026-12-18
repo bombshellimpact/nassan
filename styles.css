@@ -435,3 +435,9 @@ p { margin: 0 0 1.1em; }
 /* White band above and below the rainbow divider so it stands out */
 .rainbow { box-sizing: content-box; border-top: 8px solid #fff; border-bottom: 8px solid #fff; }
 body > .rainbow { border-top: 0; }
+
+/* Newsletter and CTA bands in violet, white text, yellow buttons */
+.newsletter-band, .cta-band { background: var(--violet); color: #fff; }
+.newsletter-band h2 { color: #fff; }
+.newsletter-band .btn-sun, .cta-band .btn-sun { background: var(--yellow); color: var(--charcoal); }
+.newsletter-band .btn-sun:hover, .cta-band .btn-sun:hover { background: #F7CD3A; }
