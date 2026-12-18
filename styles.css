@@ -554,3 +554,4 @@ body > .rainbow { border-top: 0; }
 
 /* Featured programs on the light blue wash */
 .bg-sky { background: var(--tint-blue); }
+.bg-sky + .divider { display: none; }
