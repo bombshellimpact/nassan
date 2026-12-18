@@ -453,3 +453,8 @@ body > .rainbow { border-top: 0; }
 .collage .photo-img.tall { aspect-ratio: 3 / 4; height: 100%; object-position: 55% 30%; }
 .collage .photo-img.wide { aspect-ratio: 1 / 1; }
 .card .photo-img { border-radius: 0; aspect-ratio: 16 / 10; }
+
+/* Contact page map */
+.map-embed { position: relative; margin-top: 28px; aspect-ratio: 16 / 11; border-radius: var(--radius); overflow: hidden; border: 4px solid var(--blue); background: var(--tint-blue); }
+.map-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.map-link { margin: 16px 0 0; }
