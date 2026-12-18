@@ -542,3 +542,6 @@ body > .rainbow { border-top: 0; }
   .foot-links a { display: inline-block; transition: transform .2s ease; }
   .foot-links a:hover { transform: translateX(6px); }
 }
+
+/* Our story section: plain white so the yellow section above has room */
+.bg-blue { background: #fff; }
