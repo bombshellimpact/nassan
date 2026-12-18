@@ -646,3 +646,7 @@ body > .rainbow { border-top: 0; }
 }
 
 .train-divider.on-yellow { background: #FDF3CF; }
+
+/* About: award graphic on the Giants news card */
+.award-card .photo-img { aspect-ratio: 16 / 9; }
+.award-card:hover .photo-img { transform: none; }
