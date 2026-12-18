@@ -644,3 +644,5 @@ body > .rainbow { border-top: 0; }
   .section *:has(> .eyebrow:first-child)::before, .section .split *:has(> .eyebrow:first-child)::before { animation: infinity-tilt 3.6s ease-in-out infinite; transform-origin: center; }
   @keyframes infinity-tilt { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
 }
+
+.train-divider.on-yellow { background: #FDF3CF; }
