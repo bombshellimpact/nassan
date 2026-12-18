@@ -480,3 +480,10 @@ body > .rainbow { border-top: 0; }
 .tax-note h2 { font-size: clamp(1.3rem, 2.4vw, 1.7rem); margin-bottom: .2em; }
 .tax-note p { margin: 0; }
 .tax-icon { flex: 0 0 56px; height: 56px; border-radius: 50%; background: var(--green); color: var(--charcoal); display: grid; place-items: center; font-size: 1.7rem; font-weight: 700; }
+
+/* Newsletter and CTA bands in the pale yellow wash, dark text, blue buttons */
+.newsletter-band, .cta-band { background: #FDF3CF; color: var(--charcoal); }
+.newsletter-band h2 { color: var(--charcoal); }
+.newsletter input { border: 2px solid var(--yellow); }
+.newsletter-band .btn-sun, .cta-band .btn-sun { background: var(--blue-deep); color: #fff; }
+.cta-band .btn-light { border-color: var(--charcoal); }
