@@ -657,3 +657,8 @@ body > .rainbow { border-top: 0; }
 
 /* About: founder section on white */
 .section:has(.founder-img) { background: #fff; }
+
+/* About: "The journey so far" on white */
+.section:has(.timeline) { background: #fff; }
+.section:has(.timeline) .timeline li::before { border-color: #fff; }
+.section:has(.timeline) .card { border: 2px solid var(--line); border-bottom: 8px solid var(--c, var(--line)); }
